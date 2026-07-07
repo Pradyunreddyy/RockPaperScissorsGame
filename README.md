@@ -1,2 +1,4 @@
 # RockPaperScissorsGame
 Built a simple Rock Paper Scissors game using JavaScript. This game is played against a computer, where the computer automatically picks a random option. This game lets player choose between rock, paper, and scissors, compare both choices, and shows who wins in each round. It can also keep track of scores and include a reset option to start over.
+
+A single-page Rock, Paper, Scissors arcade game where you play against the computer. Pick Rock, Paper, or Scissors from the buttons, and the CPU "thinks" (cycling through icons like a slot machine) before landing on its own random pick. Both choices slide into a central arena, clash with a screen-shake and spark burst, then a color-coded banner announces the winner. Scores for you and the CPU are tracked live, a win-streak flame appears after 2+ consecutive wins, and a reset button clears the match. Fully responsive, keyboard-accessible, and respects reduced-motion preferences.
